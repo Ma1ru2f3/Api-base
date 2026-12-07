@@ -41,6 +41,10 @@
     "4k": {
       "name": "4K HD API",
       "url": "https://www.maruf-api.abrdns.com/hd"
+    },
+    "quiz": {
+      "name": "Quiz API",
+      "url": "https://www.maruf-api.abrdns.com/quiz"
     }
   }
 }
